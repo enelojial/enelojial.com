@@ -50,12 +50,13 @@ redirect_from: /about.html
 ## Group Exhibitions
 
 ### 2026
+- *In Dreams*, Antler Gallery & Talon Gallery, USA
 - *Small Works*, Beinart Gallery, Australia
 - *SMOL 3.0*, Thinkspace Projects, USA
 - *The Moleskin Project XIII*, Harman Projects, USA
-- *Small Mercies*, Antler Gallery & Talon Gallery, USA (Thinkspace Projects)
+- *Small Mercies*, Antler Gallery & Talon Gallery, USA
 - *16 x 20*, Harman Projects, USA
-- *Meliorism*, Harman Projects, USA (Thinkspace Projects)
+- *Meliorism*, Harman Projects, USA
 - *Our Fantabulously Furry Feline Friends*, Thinkspace Projects, USA
 
 
