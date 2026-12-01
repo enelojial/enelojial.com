@@ -50,6 +50,7 @@ redirect_from: /about.html
 ## Group Exhibitions
 
 ### 2026
+- *Extracurricular Activities 2.*, Thinkspace Projects, USA
 - *In Dreams*, Antler Gallery & Talon Gallery, USA
 - *Small Works*, Beinart Gallery, Australia
 - *SMOL 3.0*, Thinkspace Projects, USA
